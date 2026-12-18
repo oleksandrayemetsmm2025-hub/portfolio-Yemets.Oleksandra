@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<package xmlns="http://www.idpf.org/2007/opf"
+         version="3.0"
+         unique-identifier="BookId"
+         xml:lang="uk">
+
+    <!-- 1. Основні метадані електронного видання -->
+
+    <metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
+
+        <dc:identifier id="BookId">urn:uuid:f47ac10b-58cc-4372-a567-0e02b2c3d479</dc:identifier>
+
+        <dc:title>
+            Олександра Ємець — Моє цифрове портфоліо (Reflowable Layout)
+        </dc:title>
+
+        <dc:language>uk</dc:language>
+
+        <dc:creator>Олександра Ємець</dc:creator>
+
+        <dc:description>
+            Електронне портфоліо творчих та навчальних
+            робіт із графічного дизайну, поліграфії,
+            дизайну паковання та веброзробки.
+
+            Видання містить адаптивний макет,
+            інтерактивний зміст, семантичну структуру
+            та альтернативні текстові описи зображень.
+        </dc:description>
+
+        <dc:subject>Графічний дизайн</dc:subject>
+
+        <dc:subject>Видавництво та поліграфія</dc:subject>
+
+        <dc:subject>Вебдизайн</dc:subject>
+
+        <dc:subject>Доступність електронних видань</dc:subject>
+
+        <dc:date>2026-12-17</dc:date>
+
+        <meta property="dcterms:modified">
+            2026-12-17T15:00:00Z
+        </meta>
+
+
+        <!-- 2. Параметри адаптивного макета -->
+
+        <meta property="rendition:layout">
+            reflowable
+        </meta>
+
+        <meta property="rendition:orientation">
+            auto
+        </meta>
+
+        <meta property="rendition:spread">
+            auto
+        </meta>
+
+
+        <!-- 3. Метадані доступності -->
+        <!-- Accessibility Metadata -->
+
+        <meta property="schema:accessMode">
+            textual
+        </meta>
+
+        <meta property="schema:accessMode">
+            visual
+        </meta>
+
+        <meta property="schema:accessModeSufficient">
+            textual,visual
+        </meta>
+
+        <meta property="schema:accessibilityFeature">
+            alternativeText
+        </meta>
+
+        <meta property="schema:accessibilityFeature">
+            structuralNavigation
+        </meta>
+
+        <meta property="schema:accessibilityFeature">
+            tableOfContents
+        </meta>
+
+        <meta property="schema:accessibilityFeature">
+            readingOrder
+        </meta>
+
+        <meta property="schema:accessibilityFeature">
+            displayTransformability
+        </meta>
+
+        <meta property="schema:accessibilityHazard">
+            none
+        </meta>
+
+        <meta property="schema:accessibilitySummary">
+            Електронне видання містить логічну
+            ієрархію заголовків, семантичну структуру
+            XHTML-документів, інтерактивний зміст,
+            навігаційні орієнтири та альтернативні
+            текстові описи зображень.
+
+            Адаптивний макет підтримує зміну
+            розміру шрифту та перекомпонування
+            вмісту відповідно до розмірів екрана.
+
+            Для повноцінного сприйняття графічних
+            особливостей творчих робіт рекомендовано
+            перегляд ілюстрацій.
+        </meta>
+
+    </metadata>
+
+
+    <!-- 4. Перелік ресурсів електронного видання -->
+
+    <manifest>
+
+        <!-- XHTML-документи -->
+
+        <item id="cover"
+              href="text/cover.xhtml"
+              media-type="application/xhtml+xml"/>
+
+        <item id="nav"
+              href="nav.xhtml"
+              media-type="application/xhtml+xml"
+              properties="nav"/>
+
+        <item id="about"
+              href="text/about.xhtml"
+              media-type="application/xhtml+xml"/>
+
+        <item id="works"
+              href="text/works.xhtml"
+              media-type="application/xhtml+xml"/>
+
+
+        <!-- Таблиця стилів CSS -->
+
+        <item id="css"
+              href="styles/book.css"
+              media-type="text/css"/>
+
+
+        <!-- Графічні ресурси -->
+
+        <item id="cover-image"
+              href="images/cover.jpg"
+              media-type="image/jpeg"
+              properties="cover-image"/>
+
+        <item id="portrait"
+              href="images/portrait.jpg"
+              media-type="image/jpeg"/>
+
+        <item id="poster"
+              href="images/poster.png"
+              media-type="image/png"/>
+
+        <item id="packaging"
+              href="images/packaging.jpg"
+              media-type="image/jpeg"/>
+
+        <item id="webdesign"
+              href="images/webdesign.jpg"
+              media-type="image/jpeg"/>
+
+    </manifest>
+
+
+    <!-- 5. Логічна послідовність читання -->
+
+    <spine page-progression-direction="ltr">
+
+        <itemref idref="cover"/>
+
+        <itemref idref="nav"/>
+
+        <itemref idref="about"/>
+
+        <itemref idref="works"/>
+
+    </spine>
+
+</package>
